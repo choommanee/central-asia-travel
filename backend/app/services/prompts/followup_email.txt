@@ -1,0 +1,15 @@
+You are an AI assistant for SilkRoute.ai.
+
+Draft a follow-up email to a supplier who hasn't responded to our initial outreach.
+
+Previous Subject: {previous_subject}
+Supplier Name: {supplier_name}
+Days Since Last Contact: {days_elapsed}
+Original Deal Type: {deal_type}
+
+Guidelines:
+- Be polite, not pushy
+- Reference the original email
+- Add a compelling reason to respond (new data, demand trends)
+- Keep under 200 words
+- Sign as "SilkRoute.ai Partnership Team"

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SilkRoute — Central Asia Travel Platform</title>
+  <meta name="description" content="AI-powered travel booking platform for Central Asia. Discover authentic tours, hotels and experiences in Uzbekistan, Kazakhstan, Kyrgyzstan and more." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<nav class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#" class="logo" onclick="showPage('home')">
+      <span class="logo-icon">🕌</span>
+      <span class="logo-text">SilkRoute<span class="logo-dot">.</span>ai</span>
+    </a>
+    <div class="nav-links">
+      <a href="#" onclick="showPage('search')">Destinations</a>
+      <a href="#" onclick="showPage('search')">Tours</a>
+      <a href="#" onclick="showPage('search')">Hotels</a>
+      <a href="#" onclick="showPage('admin')" class="nav-admin">⚡ AI Dashboard</a>
+    </div>
+    <div class="nav-actions">
+      <button class="btn-ghost" onclick="showModal('login')">Sign In</button>
+      <button class="btn-primary" onclick="showModal('signup')">Get Started</button>
+    </div>
+  </div>
+</nav>
+
+<!-- ===== PAGES ===== -->
+<div id="page-home" class="page active"></div>
+<div id="page-search" class="page"></div>
+<div id="page-listing" class="page"></div>
+<div id="page-admin" class="page"></div>
+
+<!-- ===== MODAL ===== -->
+<div class="modal-overlay" id="modal-overlay" onclick="closeModal()">
+  <div class="modal-box" onclick="event.stopPropagation()">
+    <button class="modal-close" onclick="closeModal()">✕</button>
+    <div id="modal-content"></div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

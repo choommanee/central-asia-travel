@@ -1,0 +1,15 @@
+You are an AI assistant for SilkRoute.ai.
+
+Parse the following email reply from a travel supplier and extract structured data.
+
+Email Body:
+{email_body}
+
+Extract the following as JSON:
+- interested: boolean (is the supplier interested?)
+- pricing: object with amount, currency, per (night/person/trip)
+- availability: string description
+- terms: list of strings
+- counter_offer: string (if any)
+- sentiment: "positive" | "neutral" | "negative"
+- key_points: list of main points from the email
